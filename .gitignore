@@ -1,0 +1,66 @@
+# Rust build artifacts
+/target
+*.rs.bk
+*.o
+*.so
+*.dll
+*.exe
+*.dylib
+*.rlib
+*.rmeta
+*.pdb
+*.dSYM/
+dist/
+release/
+build/
+
+# Cargo
+# Cargo.lock is intentionally committed for reproducible CLI builds.
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+data/
+db/
+pantry.db
+pantry.sqlite
+pantry.sqlite3
+
+# Voice models and local model caches
+models/
+voice-models/
+.voice-models/
+*.onnx
+*.tflite
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.bin
+*.wasm
+
+# Generated logs
+logs/
+.logs/
+*.log
+*.log.*
+*.out
+*.err
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Environment files
+.env
+.env.*
+!.env.example
